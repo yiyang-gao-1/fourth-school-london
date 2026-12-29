@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the working paper, this repository and the commit used for replication."
+type: software
+title: "How far is the fourth school? Walking access and admissions pressure in London"
+authors:
+  - family-names: Gao
+    given-names: Yiyang
+repository-code: "https://github.com/yiyang-gao-1/fourth-school-london"
+url: "https://yiyang-gao-1.github.io/fourth-school.pdf"
+date-released: 2026-12-29
+keywords:
+  - school access
+  - walking
+  - London
+  - spatial analysis
+  - R
