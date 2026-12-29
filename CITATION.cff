@@ -1,12 +1,14 @@
 cff-version: 1.2.0
-message: "Please cite the working paper, this repository and the commit used for replication."
+message: "Please cite this release when using the code or data. Cite the working paper separately when discussing the research."
 type: software
-title: "How far is the fourth school? Walking access and admissions pressure in London"
+title: "How far is the fourth school? R code and replication data for walking access and admissions pressure in London"
 authors:
   - family-names: Gao
     given-names: Yiyang
+    orcid: "https://orcid.org/0000-0003-0421-7760"
+version: "1.0.0"
 repository-code: "https://github.com/yiyang-gao-1/fourth-school-london"
-url: "https://yiyang-gao-1.github.io/fourth-school.pdf"
+url: "https://github.com/yiyang-gao-1/fourth-school-london/releases/tag/v1.0.0"
 date-released: 2026-12-29
 keywords:
   - school access

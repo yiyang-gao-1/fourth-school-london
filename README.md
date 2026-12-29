@@ -3,7 +3,7 @@
 **Walking access and admissions pressure in London**  
 Yiyang Gao · Working paper of 29 December 2026 · September 2025 Year 7 entry
 
-[Working paper (PDF)](https://yiyang-gao-1.github.io/fourth-school.pdf) · [Interactive map](https://yiyang-gao-1.github.io/portfolio.html#transport) · [Research summary](https://yiyang-gao-1.github.io/research.html#school-access) · [Download the code and data](https://github.com/yiyang-gao-1/fourth-school-london/archive/refs/heads/main.zip)
+[Working paper (PDF)](https://yiyang-gao-1.github.io/fourth-school.pdf) · [Interactive map](https://yiyang-gao-1.github.io/portfolio.html#transport) · [Research summary](https://yiyang-gao-1.github.io/research.html#school-access) · [Download v1.0.0 (ZIP)](https://github.com/yiyang-gao-1/fourth-school-london/archive/refs/tags/v1.0.0.zip)
 
 Imagine that three schools are within a half-hour walk and one becomes unavailable. How long would the walk to a fourth take? This repository reproduces the main walking results from six small tables. It covers 4,993 London neighbourhoods with resolved journeys. A fourth school is a potential substitute. The analysis cannot predict offers to individual children.
 
@@ -16,6 +16,8 @@ Rscript --vanilla run.R
 ```
 
 Open `results/figures.pdf` for three charts and `results/table_2.csv` for the central comparison. A successful run reports **85 numeric checks passed**. Review `results/checks.csv` for every target and tolerance. An existing output folder is protected. To run again, supply a new path, for example `Rscript --vanilla run.R results-again`. The checks refer to this paper's sample and will flag a different input vintage.
+
+To verify the six inputs on macOS before running the analysis, use `shasum -a 256 -c data/SHA256SUMS` from the same folder. On Linux, use `sha256sum -c data/SHA256SUMS`.
 
 ## What to look for
 
@@ -41,7 +43,7 @@ The school totals describe all applicants to the three schools. Each neighbourho
 | Sensitivity analyses | `weighting.csv`, `omit_borough.csv`, `common_support.csv`, `scenarios.csv` | Vary the weights, area sample, time limit, walking speed or school set. |
 | Figures 2, 5 and 6 | `figures.pdf` | Redraw selected results, including the 12 Hounslow areas with a 40–63 minute range. |
 
-**Reading note.** In section 4.7 on page 20, the zero-gap scenario is printed as 22.9%. The archived estimate is 22.95446682%, which rounds to **23.0%** at one decimal place. See the London row of `table_1.csv`. The published PDF is unchanged.
+**Rounding in Section 4.7.** The London estimate for the zero-gap scenario is 22.95446682%, or **23.0%** to one decimal place. See the London row of `table_1.csv` and the [revision history](CHANGELOG.md).
 
 ## Optional extensions
 
@@ -52,7 +54,14 @@ The school totals describe all applicants to the three schools. Each neighbourho
 
 The main run starts from area and trio summaries. The R modules consolidate the original R and Python analyses. They do not rebuild the historical school register, the street network, the school crosswalk or the external benchmark matching. Individual schools cannot be removed from the summaries to repeat the leave-one-school-out diagnostic. The route audits, the incomplete public transport pilot in Table 3 and the original map artwork are outside this release.
 
-See [data dictionary, sources and rights](DATA.md) before reusing material. The repository includes no pupil records, school identifiers, origin–destination matrix, network files or timetables. No separate open-source licence has been assigned to the research code. The source datasets retain their own terms.
+The repository includes no pupil records, school identifiers, origin–destination matrix, network files or timetables.
 
-**Citation**  
-Gao, Y. (2026). *How far is the fourth school? Walking access and admissions pressure in London*. Working paper, 29 December. Cite the [paper](https://yiyang-gao-1.github.io/fourth-school.pdf) and the commit of this repository used for replication. The working paper has not been peer reviewed.
+## Licence and citation
+
+The [MIT licence](LICENSE) applies to Yiyang Gao’s original R and C++ code and accompanying software documentation. Keep the copyright and licence notice with copies or substantial portions of the software. The six data tables, source datasets, third-party material, working paper and map fall outside this licence. See [data dictionary, sources and rights](DATA.md) for source-specific terms and acknowledgements.
+
+**Software and replication data**  
+Gao, Y. (2026). *How far is the fourth school? R code and replication data for walking access and admissions pressure in London* (version 1.0.0). [GitHub release](https://github.com/yiyang-gao-1/fourth-school-london/releases/tag/v1.0.0).
+
+**Working paper**  
+Gao, Y. (2026). [*How far is the fourth school? Walking access and admissions pressure in London*](https://yiyang-gao-1.github.io/fourth-school.pdf). Working paper, 29 December. This paper has not been peer reviewed.
