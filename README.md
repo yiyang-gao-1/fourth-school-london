@@ -5,6 +5,8 @@ Yiyang Gao · Working paper of 29 December 2026 · September 2025 Year 7 entry
 
 [Working paper (PDF)](https://yiyang-gao-1.github.io/fourth-school.pdf) · [Interactive map](https://yiyang-gao-1.github.io/portfolio.html#transport) · [Research summary](https://yiyang-gao-1.github.io/research.html#school-access) · [Download v1.0.0 (ZIP)](https://github.com/yiyang-gao-1/fourth-school-london/archive/refs/tags/v1.0.0.zip)
 
+**Archived code and data** · [Zenodo DOI 10.5281/zenodo.25759282](https://doi.org/10.5281/zenodo.25759282) · [GitHub release v1.0.0](https://github.com/yiyang-gao-1/fourth-school-london/releases/tag/v1.0.0)
+
 Imagine that three schools are within a half-hour walk and one becomes unavailable. How long would the walk to a fourth take? This repository reproduces the main walking results from six small tables. It covers 4,993 London neighbourhoods with resolved journeys. A fourth school is a potential substitute. The analysis cannot predict offers to individual children.
 
 ## Run the analysis
@@ -61,7 +63,9 @@ The repository includes no pupil records, school identifiers, origin–destinati
 The [MIT licence](LICENSE) applies to Yiyang Gao’s original R and C++ code and accompanying software documentation. Keep the copyright and licence notice with copies or substantial portions of the software. The six data tables, source datasets, third-party material, working paper and map fall outside this licence. See [data dictionary, sources and rights](DATA.md) for source-specific terms and acknowledgements.
 
 **Software and replication data**  
-Gao, Y. (2026). *How far is the fourth school? R code and replication data for walking access and admissions pressure in London* (version 1.0.0). [GitHub release](https://github.com/yiyang-gao-1/fourth-school-london/releases/tag/v1.0.0).
+Gao, Y. (2026). *How far is the fourth school? R code and replication data for walking access and admissions pressure in London* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25759282](https://doi.org/10.5281/zenodo.25759282)
+
+Use this version DOI to cite the exact files used in the paper. The [all-versions DOI](https://doi.org/10.5281/zenodo.25759281) follows the latest release archived on Zenodo.
 
 **Working paper**  
 Gao, Y. (2026). [*How far is the fourth school? Walking access and admissions pressure in London*](https://yiyang-gao-1.github.io/fourth-school.pdf). Working paper, 29 December. This paper has not been peer reviewed.
